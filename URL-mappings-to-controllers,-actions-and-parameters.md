@@ -2,6 +2,12 @@ LiteApi is using old-school root/controller/action mapping methods. By default e
 
 ## Controllers matching
 
+<div style="Background-color: red; color: white; padding: 10px">
+<strong>Warning!!! this article is obsolate from version >= 0.4.0, it will be updated to reflect the changes. </strong>
+</div>
+
+<br/>
+
 If we want to change UrlRoot ('/api/' part from URL above) we can use `LiteApi.Attributes.UrlRootAttribute`. With this attribute we can set different root of the controller or even remove the root. Check following examples:
 
 ```csharp
