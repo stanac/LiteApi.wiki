@@ -4,7 +4,7 @@ LiteApi is using old-school root/controller/action mapping methods. By default e
 <strong>Update:</strong> this post has been updated to reflect changes in version >= 0.4.0
 </div>
 <div style="Background-color: lightblue; lightblue: white; padding: 10px">
-<strong>Update 2:</strong> LiteApi since v0.6 supports restful links, see [here](http://stanacev.com/2017/02/12/whats-new-in-liteapi-v0-7-0/#restfullinks)
+<strong>Update 2:</strong> LiteApi since v0.6 supports restful links, see <a href="http://stanacev.com/2017/02/12/whats-new-in-liteapi-v0-7-0/#restfullinks">here</a>.
 </div>
 
 ---
